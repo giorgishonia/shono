@@ -61,7 +61,7 @@ const Navigation = () => {
               className="hover:scale-110 transition-all duration-300"
             >
               <img 
-                src="/src/assets/sg-logo.png" 
+                src="/sg-logo.png" 
                 alt="SG Logo" 
                 className="h-8 invert w-auto"
               />
